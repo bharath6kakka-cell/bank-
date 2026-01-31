@@ -1,0 +1,41 @@
+Common Types of Bank Documents
+
+Bank Statements: 
+		Monthly or quarterly summaries of account activity, including transactions, deposits, withdrawals, and balances.
+Account Opening Forms: 
+		Applications for savings, current, or deposit accounts (e.g., FD, Recurring Deposit).
+KYC Documents: 
+		Officially Valid Documents (OVDs) such as Passports, Driver’s License, Voter ID, NREGA Job Cards, and Aadhaar.
+		Loan/Credit Documents: 
+		Agreements, facility letters, and security documents (e.g., debentures).
+		Corporate/Business Documents: 
+		Board Resolutions, Partnership Letters of Authority, or Incorporation Certificates. 
+Key Components of a Bank Statement
+
+A standard bank statement includes the account holder’s name, bank account number, branch details, statement period, opening balance, detailed transactions, and the final closing balance. 
+Common KYC Documentation Requirements
+Individuals:
+	   Proof of Identity and Address (Passport, PAN, Voter ID, Driving License, Aadhaar).
+Entities: 
+	PAN in the name of the firm, Certificate of Incorporation, Board Resolution, and KYC for partners/directors.
+Small Accounts:
+		 May be opened with simplified documentation (self-attested photograph and signature). Common Types of Bank Documents
+Bank Statements: 
+		Monthly or quarterly summaries of account activity, including transactions, deposits, withdrawals, and balances.
+Account Opening Forms: 
+		Applications for savings, current, or deposit accounts (e.g., FD, Recurring Deposit).
+KYC Documents: 
+		Officially Valid Documents (OVDs) such as Passports, Driver’s License, Voter ID, NREGA Job Cards, and Aadhaar.
+Loan/Credit Documents: 
+		Agreements, facility letters, and security documents (e.g., debentures).
+Corporate/Business Documents: 
+		Board Resolutions, Partnership Letters of Authority, or Incorporation Certificates. 
+Key Components of a Bank Statement
+
+A standard bank statement includes the account holder’s name, bank account number, branch details, statement period, opening balance, detailed transactions, and the final closing balance. 
+Common KYC Documentation Requirements
+Individuals: 
+	Proof of Identity and Address (Passport, PAN, Voter ID, Driving License, Aadhaar).
+Entities: 
+	PAN in the name of the firm, Certificate of Incorporation, Board Resolution, and KYC for partners/directors.
+Small Accounts: May be opened with simplified documentation (self-attested photograph and signature). 
